@@ -1,0 +1,6 @@
+BH <?xml version="1.0" encoding="UTF-8"?>
+<orderConfirmation>
+  <id>SAMPLE-1001</id>
+  <processingStatus>SENT_TO_RECEIVER</processingStatus>
+  <totalAmount currency="INR">1500.00</totalAmount>
+</orderConfirmation>
